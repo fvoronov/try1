@@ -15,3 +15,15 @@
 # new_arr = list(map(sort(arr), arr))
 # sort(new_arr)
 # print(new_arr)
+
+# transactions_uah = [1200, 450, 890, 15000, 320, 50]
+#
+# new_arr = list(map(lambda x:(x*41.5), transactions_uah))
+# print(new_arr)
+#
+# raw_salaries = ["  1500", "2300 ", "  1850  ", "4000"]
+#
+# salaries = list(map(lambda x:int(x.strip), raw_salaries))
+#
+# print(salaries)
+#
